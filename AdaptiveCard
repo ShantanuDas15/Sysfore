@@ -1,0 +1,12 @@
+{
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    { "type": "TextBlock", "text": "Select your OS:", "weight": "Bolder" },
+    { "type": "Input.ChoiceSet", "id": "os_choice", "choices": [
+        { "title": "Windows 11", "value": "win11" },
+        { "title": "MacOS", "value": "mac" }
+      ]}
+  ],
+  "actions": [ { "type": "Action.Submit", "title": "Confirm" } ]
+}
